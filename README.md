@@ -37,19 +37,19 @@ The project features an elegant visual identity, premium product presentation, r
 ## 📸 Screenshots
 
 ### Home
-![Home](screenshots/Home.png)
+![Home](Home.png)
 
 ### Shop
-![Shop](screenshots/Shop.png)
+![Shop](Shop.png)
 
 ### Collection
-![Collection](screenshots/Collection.png)
+![Collection](Collections.png)
 
 ### About
-![About](screenshots/About.png)
+![About](About.png)
 
 ### Journal
-![Journal](screenshots/Journal.png)
+![Journal](Journal.png)
 
 ## 🎯 Project Purpose
 
